@@ -1,0 +1,155 @@
+{
+  "scores": {
+    "10000": {
+      "arms": {
+        "CS": {
+          "w": 12,
+          "d": 879,
+          "l": 109,
+          "n": 1000,
+          "points": 451.5,
+          "score": 0.4515,
+          "win_rate": 0.012,
+          "decisive_share": 0.09917355371900827,
+          "delta_elo": -33.80755090448211,
+          "flags": 0,
+          "ci": [
+            0.4415,
+            0.461
+          ],
+          "p": 1.0650640214744005e-22,
+          "pairs": 500,
+          "white": {
+            "w": 10,
+            "d": 472,
+            "l": 18,
+            "n": 500,
+            "points": 246.0,
+            "score": 0.492,
+            "win_rate": 0.02,
+            "decisive_share": 0.35714285714285715,
+            "delta_elo": -5.559443806623583,
+            "flags": 0
+          },
+          "black": {
+            "w": 2,
+            "d": 407,
+            "l": 91,
+            "n": 500,
+            "points": 205.5,
+            "score": 0.411,
+            "win_rate": 0.004,
+            "decisive_share": 0.021505376344086023,
+            "delta_elo": -62.509389164412966,
+            "flags": 0
+          },
+          "elo_ci": [
+            -40.8369878152162,
+            -27.155135918836194
+          ],
+          "target": 1000,
+          "excluded": [],
+          "terminations": {
+            "THREEFOLD_REPETITION": 826,
+            "CHECKMATE": 121,
+            "INSUFFICIENT_MATERIAL": 40,
+            "FIFTY_MOVES": 6,
+            "STALEMATE": 7
+          },
+          "paired_change": {
+            "delta": -0.0335,
+            "ci": [
+              -0.051,
+              -0.0165
+            ],
+            "p": 0.0002513628633146406
+          },
+          "black_minus_white": {
+            "delta": -0.081,
+            "ci": [
+              -0.102,
+              -0.06
+            ],
+            "p": 1.416106377740096e-13
+          }
+        }
+      },
+      "gaps": {}
+    }
+  },
+  "metrics": {
+    "10000": {
+      "C": {
+        "moves": 47749,
+        "check_evasions": 4289,
+        "promotions": 66,
+        "underpromotions": 12,
+        "captures": 8685,
+        "checks_given": 3373,
+        "checkmates_delivered": 12,
+        "creative_pairs": 0,
+        "creative_switches": 0,
+        "creative_leader_choices": 0,
+        "creative_fallbacks": 0,
+        "creative_missing": 0,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 80,
+        "pv_bestmove_disagreements": 105,
+        "comparable_turns": 47749,
+        "peak_mib": 137.6796875,
+        "charged_s": 12440.1760559,
+        "cpu_s": 12409.84375,
+        "flags": 0,
+        "nodes": 21652423418,
+        "reported_turns": 47749,
+        "median_of_game_median_depths": 21.0
+      },
+      "S": {
+        "moves": 47545,
+        "check_evasions": 3236,
+        "promotions": 151,
+        "underpromotions": 9,
+        "captures": 8993,
+        "checks_given": 4422,
+        "checkmates_delivered": 109,
+        "creative_pairs": 0,
+        "creative_switches": 0,
+        "creative_leader_choices": 0,
+        "creative_fallbacks": 0,
+        "creative_missing": 0,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 211,
+        "pv_bestmove_disagreements": 39,
+        "comparable_turns": 47545,
+        "peak_mib": 321.17578125,
+        "charged_s": 11594.6172243,
+        "cpu_s": 11759.25,
+        "flags": 0,
+        "nodes": 19484981295,
+        "reported_turns": 47545,
+        "median_of_game_median_depths": 21.0
+      }
+    }
+  },
+  "names": {
+    "A": "Rookline T06 Analysis",
+    "C": "Rookline Competitive 01",
+    "V": "Rookline Creative 01",
+    "E": "Rookline Evolution",
+    "S": "Stockfish 19"
+  },
+  "total": 1000,
+  "sf": 1000,
+  "flags": 0,
+  "skipped": [],
+  "omitted": [],
+  "fast_stop": false,
+  "conditions": {
+    "timed_turns": 95294
+  },
+  "binaries": {
+    "C": "253af929e9d1887aeea7386665a9ac83abc4454a0d56f52d2bb1cddb30ecb652",
+    "S": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0"
+  },
+  "manifest": "d8c8c441dd1f9fb5b3857a8dd05710b9415e405407109d133b9814935a139807"
+}

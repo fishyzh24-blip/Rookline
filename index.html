@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Round 20 · Rookline match archive</title>
+<link rel="stylesheet" href="viewer/style.css">
+<script defer src="records/games.js"></script>
+<script defer src="viewer/board.js"></script>
+<script defer src="viewer/play.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">
+    <svg width="29" height="32" viewBox="0 0 34 36" aria-hidden="true"><path fill="#b9f3bf" d="M3 2h6v6h5V2h6v6h5V2h6v12l-5 4 2 8H6l2-8-5-4zM3 29h28v5H3z"/><path fill="#152123" d="M14 21a3 3 0 1 1 6 0v5h-6z"/></svg>
+    Rookline
+  </a>
+  <span>Round 20</span>
+  <a class="download" href="records/round-20.pgn" download>All games ↓</a>
+</header>
+<main>
+  <section id="arena" aria-label="Game replay">
+    <div class="seat"><span id="far"></span><time id="farTime"></time></div>
+    <div id="board" role="img" aria-label="Chess position"></div>
+    <div class="seat"><span id="near"></span><time id="nearTime"></time></div>
+    <input type="range" id="seek" min="0" max="16" value="16" aria-label="Replay position">
+    <div class="controls">
+      <button id="first" aria-label="Start" title="Start (Home)">|‹</button>
+      <button id="prev" aria-label="Previous move" title="Previous move (Left)">‹</button>
+      <button id="start" title="Jump to the end of the assigned opening">Move 9</button>
+      <button id="next" aria-label="Next move" title="Next move (Right)">›</button>
+      <button id="last" aria-label="End" title="End (End)">›|</button>
+      <button id="flip" aria-label="Flip board" title="Flip board (F)">Flip</button>
+    </div>
+  </section>
+  <section id="panel" aria-label="Game library">
+    <h1>Match archive</h1>
+    <a class="feature" href="#15-CS-1/115">Watch the finish · Two promotions against Stockfish →</a>
+    <div class="filters">
+      <label>Match<select id="pair">
+        <option value="CS">R15 Lab vs Stockfish 19</option>
+        <option value="CE">R15 Lab vs Evolution</option>
+        <option value="CP">R15 Lab vs Bastion</option>
+        <option value="ES">Evolution vs Stockfish 19</option>
+        <option value="PS">Bastion vs Stockfish 19</option>
+      </select></label>
+      <label>Result<select id="outcome">
+        <option value="all">All</option><option value="win">Won</option>
+        <option value="draw">Drew</option><option value="loss">Lost</option>
+      </select></label>
+    </div>
+    <p id="summary"></p>
+    <label>Game<select id="game"></select></label>
+    <div class="row"><button id="returnGame">Reverse colors</button><a id="save" href="#" download>Save PGN ↓</a></div>
+    <div class="result"><strong id="result"></strong><span id="reason"></span></div>
+    <div id="position" aria-live="polite"></div>
+    <div id="moves" tabindex="0" aria-label="Move list"></div>
+    <p class="hint">The first eight moves per side were assigned. Clocks show time left after each played move, including the 40 ms increment. A late reply never reaches the board.</p>
+  </section>
+</main>
+<footer><span>25 openings · 250 games · 4 s + 40 ms</span><span>← → to move · F to flip</span></footer>
+<noscript>Enable JavaScript for local replay or download the PGN above.</noscript>
+</body>
+</html>

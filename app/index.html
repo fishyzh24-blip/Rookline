@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rookline · Chess board</title><link rel="icon" href="assets/rook.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="shell"><strong class="brand"><img src="assets/rook.svg" alt="">Rookline</strong>
+<nav><button id="play" aria-pressed="true">Play</button><button id="study" aria-pressed="false">Analyze</button><a href="/records/test-01/Report.html" target="_blank" rel="noopener">Games ↗</a></nav>
+<span class="local">Local board</span></div></header>
+<main class="shell">
+<section id="stage">
+<div class="seat"><span id="north"></span><button id="flip" title="Flip board (F)" aria-label="Flip board">⇅ <small>Flip</small></button></div>
+<div id="board" aria-label="Chess board"></div>
+<div class="seat"><span id="south"></span><span id="status" role="status"></span></div>
+</section>
+<aside>
+<div id="playTools">
+<div class="kicker">Your opponent</div>
+<div id="options">
+<button data-role="competitive" aria-pressed="true"><b>Eclipse</b><small>Competitive</small></button>
+<button data-role="analysis" aria-pressed="false"><b>Clarity</b><small>Analysis</small></button>
+<button data-role="creative" aria-pressed="false"><b>Rift</b><small>Creative</small></button>
+</div>
+<div class="row"><label>Play as<select id="side"><option value="w">White</option><option value="b">Black</option></select></label>
+<label>Search per turn<select id="power"><option value="15000">Quick · 15k</option><option value="50000">Fast · 50k</option><option value="250000" selected>Standard · 250k</option><option value="1000000">Deep · 1M</option></select></label></div>
+<button class="primary" id="newgame">New game</button>
+</div>
+<div id="analysisTools" hidden>
+<div class="between"><div class="kicker">Clarity<span> / Evaluation</span></div>
+<select aria-label="Analysis nodes" id="budget"><option value="15000">15k nodes</option><option value="50000" selected>50k nodes</option><option value="250000">250k nodes</option><option value="1000000">1M nodes</option></select></div>
+<div class="between"><strong id="score">…</strong><div id="best"></div></div>
+<button id="graph" title="Select a position" aria-label="Evaluation by half-move, click to navigate"></button>
+<div id="meta" class="between"></div><div id="line"></div>
+<div class="actions"><button id="load">Import PGN / FEN</button><button id="reset">Clear board</button></div>
+<button id="sample">Explore a win against Stockfish ↗</button>
+</div>
+<div class="history"><div class="between"><div class="kicker">Moves</div><button id="save">Save PGN ↓</button></div>
+<div id="moves"></div>
+<div class="transport">
+<button id="first" aria-label="Start">|‹</button><button id="back" aria-label="Previous">‹</button>
+<button id="next" aria-label="Next">›</button><button id="last" aria-label="End">›|</button>
+</div></div>
+<div class="actions" id="actions"><button id="undo">Take back</button><button id="review">Analyze game →</button></div>
+<div id="notice" role="alert"></div><button id="retry" hidden>Retry search</button>
+</aside>
+</main>
+<dialog id="import"><h2>Analyze a game</h2><p>Paste one game or a FEN position. Importing replaces the current analysis.</p>
+<input type="file" id="file" accept=".pgn,.fen,.txt"><textarea id="pgn" placeholder="1. e4 e5 2. Nf3 Nc6 …" aria-label="PGN or FEN"></textarea>
+<div id="problem" role="alert"></div><div class="actions"><button id="cancel">Cancel</button><button class="primary" id="apply">Analyze</button></div></dialog>
+<dialog id="promote"><h2>Promote pawn</h2><div class="actions"><button data-p="q">Queen</button><button data-p="r">Rook</button><button data-p="b">Bishop</button><button data-p="n">Knight</button></div></dialog>
+<script type="module" src="board.mjs"></script>
+</body></html>

@@ -1,0 +1,1703 @@
+{
+  "scores": {
+    "400": {
+      "arms": {
+        "CS": {
+          "black_minus_white": {
+            "delta": -0.06521739130434782,
+            "ci": [
+              -0.09683794466403162,
+              -0.03260869565217391
+            ],
+            "p": 9.553810053177891e-05
+          },
+          "w": 113,
+          "d": 756,
+          "l": 143,
+          "n": 1012,
+          "points": 491.0,
+          "score": 0.4851778656126482,
+          "win_rate": 0.11166007905138339,
+          "decisive_share": 0.44140625,
+          "delta_elo": -10.302492470622408,
+          "flags": 3,
+          "ci": [
+            0.47035573122529645,
+            0.5
+          ],
+          "p": 0.055578453925123124,
+          "pairs": 506,
+          "pair_scores": [
+            8,
+            103,
+            309,
+            83,
+            3
+          ],
+          "white": {
+            "w": 71,
+            "d": 382,
+            "l": 53,
+            "n": 506,
+            "points": 262.0,
+            "score": 0.5177865612648221,
+            "win_rate": 0.14031620553359683,
+            "decisive_share": 0.5725806451612904,
+            "delta_elo": 12.36458599240641,
+            "flags": 3
+          },
+          "black": {
+            "w": 42,
+            "d": 374,
+            "l": 90,
+            "n": 506,
+            "points": 229.0,
+            "score": 0.4525691699604743,
+            "win_rate": 0.08300395256916997,
+            "decisive_share": 0.3181818181818182,
+            "delta_elo": -33.0577146898242,
+            "flags": 0
+          },
+          "wins": [
+            "009-CS-1",
+            "009-CS-0",
+            "018-CS-0",
+            "019-CS-0",
+            "022-CS-0",
+            "028-CS-0",
+            "030-CS-0",
+            "031-CS-0",
+            "032-CS-0",
+            "037-CS-1",
+            "038-CS-0",
+            "048-CS-1",
+            "064-CS-0",
+            "065-CS-1",
+            "068-CS-0",
+            "070-CS-0",
+            "071-CS-0",
+            "074-CS-1",
+            "083-CS-0",
+            "095-CS-1",
+            "101-CS-0",
+            "103-CS-0",
+            "105-CS-0",
+            "106-CS-0",
+            "111-CS-0",
+            "119-CS-0",
+            "124-CS-1",
+            "125-CS-0",
+            "126-CS-0",
+            "127-CS-0",
+            "132-CS-0",
+            "143-CS-0",
+            "152-CS-1",
+            "162-CS-1",
+            "163-CS-0",
+            "168-CS-0",
+            "171-CS-1",
+            "181-CS-0",
+            "189-CS-1",
+            "191-CS-0",
+            "193-CS-1",
+            "202-CS-1",
+            "209-CS-1",
+            "212-CS-1",
+            "216-CS-0",
+            "220-CS-0",
+            "226-CS-0",
+            "226-CS-1",
+            "231-CS-0",
+            "232-CS-1",
+            "236-CS-0",
+            "237-CS-0",
+            "239-CS-0",
+            "240-CS-1",
+            "246-CS-1",
+            "248-CS-0",
+            "252-CS-0",
+            "254-CS-0",
+            "257-CS-0",
+            "259-CS-0",
+            "264-CS-1",
+            "268-CS-1",
+            "270-CS-0",
+            "284-CS-1",
+            "286-CS-0",
+            "289-CS-0",
+            "292-CS-1",
+            "304-CS-1",
+            "306-CS-1",
+            "308-CS-0",
+            "308-CS-1",
+            "315-CS-1",
+            "320-CS-0",
+            "321-CS-0",
+            "325-CS-0",
+            "327-CS-1",
+            "329-CS-0",
+            "336-CS-0",
+            "342-CS-0",
+            "343-CS-1",
+            "345-CS-1",
+            "349-CS-1",
+            "353-CS-0",
+            "366-CS-0",
+            "370-CS-1",
+            "373-CS-1",
+            "378-CS-1",
+            "383-CS-0",
+            "387-CS-0",
+            "390-CS-0",
+            "391-CS-0",
+            "392-CS-0",
+            "398-CS-0",
+            "412-CS-0",
+            "413-CS-1",
+            "416-CS-0",
+            "418-CS-1",
+            "423-CS-0",
+            "435-CS-0",
+            "442-CS-0",
+            "449-CS-0",
+            "450-CS-0",
+            "452-CS-0",
+            "457-CS-1",
+            "464-CS-1",
+            "465-CS-1",
+            "469-CS-0",
+            "470-CS-1",
+            "490-CS-1",
+            "494-CS-0",
+            "495-CS-0",
+            "504-CS-1",
+            "506-CS-0"
+          ],
+          "terminations": {
+            "THREEFOLD_REPETITION": 636,
+            "INSUFFICIENT_MATERIAL": 91,
+            "CHECKMATE": 254,
+            "TIME_FORFEIT": 3,
+            "FIFTY_MOVES": 21,
+            "STALEMATE": 7
+          }
+        },
+        "AS": {
+          "black_minus_white": {
+            "delta": -0.07894736842105263,
+            "ci": [
+              -0.2631578947368421,
+              0.10526315789473684
+            ],
+            "p": 0.58984375
+          },
+          "w": 5,
+          "d": 27,
+          "l": 6,
+          "n": 38,
+          "points": 18.5,
+          "score": 0.4868421052631579,
+          "win_rate": 0.13157894736842105,
+          "decisive_share": 0.45454545454545453,
+          "delta_elo": -9.14515318380165,
+          "flags": 0,
+          "ci": [
+            0.40789473684210525,
+            0.5657894736842105
+          ],
+          "p": 1.0,
+          "pairs": 19,
+          "pair_scores": [
+            0,
+            5,
+            10,
+            4,
+            0
+          ],
+          "white": {
+            "w": 4,
+            "d": 12,
+            "l": 3,
+            "n": 19,
+            "points": 10.0,
+            "score": 0.5263157894736842,
+            "win_rate": 0.21052631578947367,
+            "decisive_share": 0.5714285714285714,
+            "delta_elo": 18.302996224270025,
+            "flags": 0
+          },
+          "black": {
+            "w": 1,
+            "d": 15,
+            "l": 3,
+            "n": 19,
+            "points": 8.5,
+            "score": 0.4473684210526316,
+            "win_rate": 0.05263157894736842,
+            "decisive_share": 0.25,
+            "delta_elo": -36.70814934225811,
+            "flags": 0
+          },
+          "wins": [
+            "122-AS-0",
+            "482-AS-0",
+            "502-AS-1",
+            "506-AS-0",
+            "508-AS-0"
+          ],
+          "terminations": {
+            "THREEFOLD_REPETITION": 22,
+            "CHECKMATE": 11,
+            "FIFTY_MOVES": 1,
+            "INSUFFICIENT_MATERIAL": 4
+          }
+        },
+        "VS": {
+          "black_minus_white": {
+            "delta": -0.15789473684210525,
+            "ci": [
+              -0.3157894736842105,
+              0.0
+            ],
+            "p": 0.1484375
+          },
+          "w": 6,
+          "d": 24,
+          "l": 8,
+          "n": 38,
+          "points": 18.0,
+          "score": 0.47368421052631576,
+          "win_rate": 0.15789473684210525,
+          "decisive_share": 0.42857142857142855,
+          "delta_elo": -18.30299622427009,
+          "flags": 1,
+          "ci": [
+            0.3684210526315789,
+            0.5789473684210527
+          ],
+          "p": 0.80859375,
+          "pairs": 19,
+          "pair_scores": [
+            1,
+            5,
+            9,
+            3,
+            1
+          ],
+          "white": {
+            "w": 4,
+            "d": 13,
+            "l": 2,
+            "n": 19,
+            "points": 10.5,
+            "score": 0.5526315789473685,
+            "win_rate": 0.21052631578947367,
+            "decisive_share": 0.6666666666666666,
+            "delta_elo": 36.708149342258174,
+            "flags": 0
+          },
+          "black": {
+            "w": 2,
+            "d": 11,
+            "l": 6,
+            "n": 19,
+            "points": 7.5,
+            "score": 0.39473684210526316,
+            "win_rate": 0.10526315789473684,
+            "decisive_share": 0.25,
+            "delta_elo": -74.25463078476466,
+            "flags": 1
+          },
+          "wins": [
+            "082-VS-0",
+            "122-VS-0",
+            "502-VS-1",
+            "510-VS-0",
+            "510-VS-1",
+            "512-VS-0"
+          ],
+          "terminations": {
+            "CHECKMATE": 13,
+            "THREEFOLD_REPETITION": 24,
+            "TIME_FORFEIT": 1
+          }
+        },
+        "ES": {
+          "black_minus_white": {
+            "delta": 0.02631578947368421,
+            "ci": [
+              -0.15789473684210525,
+              0.21052631578947367
+            ],
+            "p": 1.0
+          },
+          "w": 2,
+          "d": 27,
+          "l": 9,
+          "n": 38,
+          "points": 15.5,
+          "score": 0.40789473684210525,
+          "win_rate": 0.05263157894736842,
+          "decisive_share": 0.18181818181818182,
+          "delta_elo": -64.7403279764284,
+          "flags": 0,
+          "ci": [
+            0.34210526315789475,
+            0.47368421052631576
+          ],
+          "p": 0.0390625,
+          "pairs": 19,
+          "pair_scores": [
+            0,
+            8,
+            10,
+            1,
+            0
+          ],
+          "white": {
+            "w": 1,
+            "d": 13,
+            "l": 5,
+            "n": 19,
+            "points": 7.5,
+            "score": 0.39473684210526316,
+            "win_rate": 0.05263157894736842,
+            "decisive_share": 0.16666666666666666,
+            "delta_elo": -74.25463078476466,
+            "flags": 0
+          },
+          "black": {
+            "w": 1,
+            "d": 14,
+            "l": 4,
+            "n": 19,
+            "points": 8.0,
+            "score": 0.42105263157894735,
+            "win_rate": 0.05263157894736842,
+            "decisive_share": 0.2,
+            "delta_elo": -55.321079266512605,
+            "flags": 0
+          },
+          "wins": [
+            "122-ES-0",
+            "442-ES-1"
+          ],
+          "terminations": {
+            "THREEFOLD_REPETITION": 24,
+            "CHECKMATE": 11,
+            "INSUFFICIENT_MATERIAL": 3
+          }
+        },
+        "CE": {
+          "black_minus_white": {
+            "delta": -0.07894736842105263,
+            "ci": [
+              -0.23684210526315788,
+              0.05263157894736842
+            ],
+            "p": 0.53125
+          },
+          "w": 3,
+          "d": 31,
+          "l": 4,
+          "n": 38,
+          "points": 18.5,
+          "score": 0.4868421052631579,
+          "win_rate": 0.07894736842105263,
+          "decisive_share": 0.42857142857142855,
+          "delta_elo": -9.14515318380165,
+          "flags": 1,
+          "ci": [
+            0.4342105263157895,
+            0.5394736842105263
+          ],
+          "p": 1.0,
+          "pairs": 19,
+          "pair_scores": [
+            0,
+            3,
+            14,
+            2,
+            0
+          ],
+          "white": {
+            "w": 2,
+            "d": 16,
+            "l": 1,
+            "n": 19,
+            "points": 10.0,
+            "score": 0.5263157894736842,
+            "win_rate": 0.10526315789473684,
+            "decisive_share": 0.6666666666666666,
+            "delta_elo": 18.302996224270025,
+            "flags": 1
+          },
+          "black": {
+            "w": 1,
+            "d": 15,
+            "l": 3,
+            "n": 19,
+            "points": 8.5,
+            "score": 0.4473684210526316,
+            "win_rate": 0.05263157894736842,
+            "decisive_share": 0.25,
+            "delta_elo": -36.70814934225811,
+            "flags": 0
+          },
+          "wins": [
+            "042-CE-0",
+            "504-CE-1",
+            "506-CE-0"
+          ],
+          "terminations": {
+            "THREEFOLD_REPETITION": 23,
+            "CHECKMATE": 6,
+            "INSUFFICIENT_MATERIAL": 6,
+            "TIME_FORFEIT": 1,
+            "FIFTY_MOVES": 1,
+            "STALEMATE": 1
+          }
+        },
+        "AE": {
+          "black_minus_white": {
+            "delta": -0.15789473684210525,
+            "ci": [
+              -0.3684210526315789,
+              0.05263157894736842
+            ],
+            "p": 0.2705078125
+          },
+          "w": 6,
+          "d": 24,
+          "l": 8,
+          "n": 38,
+          "points": 18.0,
+          "score": 0.47368421052631576,
+          "win_rate": 0.15789473684210525,
+          "decisive_share": 0.42857142857142855,
+          "delta_elo": -18.30299622427009,
+          "flags": 1,
+          "ci": [
+            0.40789473684210525,
+            0.5526315789473685
+          ],
+          "p": 0.7265625,
+          "pairs": 19,
+          "pair_scores": [
+            0,
+            5,
+            11,
+            3,
+            0
+          ],
+          "white": {
+            "w": 5,
+            "d": 11,
+            "l": 3,
+            "n": 19,
+            "points": 10.5,
+            "score": 0.5526315789473685,
+            "win_rate": 0.2631578947368421,
+            "decisive_share": 0.625,
+            "delta_elo": 36.708149342258174,
+            "flags": 1
+          },
+          "black": {
+            "w": 1,
+            "d": 13,
+            "l": 5,
+            "n": 19,
+            "points": 7.5,
+            "score": 0.39473684210526316,
+            "win_rate": 0.05263157894736842,
+            "decisive_share": 0.16666666666666666,
+            "delta_elo": -74.25463078476466,
+            "flags": 0
+          },
+          "wins": [
+            "042-AE-0",
+            "122-AE-0",
+            "242-AE-0",
+            "482-AE-0",
+            "504-AE-1",
+            "510-AE-0"
+          ],
+          "terminations": {
+            "THREEFOLD_REPETITION": 24,
+            "CHECKMATE": 13,
+            "TIME_FORFEIT": 1
+          }
+        },
+        "VE": {
+          "black_minus_white": {
+            "delta": 0.02631578947368421,
+            "ci": [
+              -0.15789473684210525,
+              0.21052631578947367
+            ],
+            "p": 1.0
+          },
+          "w": 3,
+          "d": 25,
+          "l": 10,
+          "n": 38,
+          "points": 15.5,
+          "score": 0.40789473684210525,
+          "win_rate": 0.07894736842105263,
+          "decisive_share": 0.23076923076923078,
+          "delta_elo": -64.7403279764284,
+          "flags": 1,
+          "ci": [
+            0.32894736842105265,
+            0.4868421052631579
+          ],
+          "p": 0.091796875,
+          "pairs": 19,
+          "pair_scores": [
+            1,
+            7,
+            9,
+            2,
+            0
+          ],
+          "white": {
+            "w": 2,
+            "d": 11,
+            "l": 6,
+            "n": 19,
+            "points": 7.5,
+            "score": 0.39473684210526316,
+            "win_rate": 0.10526315789473684,
+            "decisive_share": 0.25,
+            "delta_elo": -74.25463078476466,
+            "flags": 0
+          },
+          "black": {
+            "w": 1,
+            "d": 14,
+            "l": 4,
+            "n": 19,
+            "points": 8.0,
+            "score": 0.42105263157894735,
+            "win_rate": 0.05263157894736842,
+            "decisive_share": 0.2,
+            "delta_elo": -55.321079266512605,
+            "flags": 1
+          },
+          "wins": [
+            "402-VE-0",
+            "504-VE-1",
+            "506-VE-0"
+          ],
+          "terminations": {
+            "THREEFOLD_REPETITION": 21,
+            "CHECKMATE": 12,
+            "TIME_FORFEIT": 1,
+            "INSUFFICIENT_MATERIAL": 2,
+            "STALEMATE": 2
+          }
+        },
+        "VC": {
+          "black_minus_white": {
+            "delta": 0.05263157894736842,
+            "ci": [
+              -0.10526315789473684,
+              0.18421052631578946
+            ],
+            "p": 0.7265625
+          },
+          "w": 4,
+          "d": 22,
+          "l": 12,
+          "n": 38,
+          "points": 15.0,
+          "score": 0.39473684210526316,
+          "win_rate": 0.10526315789473684,
+          "decisive_share": 0.25,
+          "delta_elo": -74.25463078476466,
+          "flags": 1,
+          "ci": [
+            0.27631578947368424,
+            0.5131578947368421
+          ],
+          "p": 0.15478515625,
+          "pairs": 19,
+          "pair_scores": [
+            3,
+            6,
+            7,
+            2,
+            1
+          ],
+          "white": {
+            "w": 1,
+            "d": 12,
+            "l": 6,
+            "n": 19,
+            "points": 7.0,
+            "score": 0.3684210526315789,
+            "win_rate": 0.05263157894736842,
+            "decisive_share": 0.14285714285714285,
+            "delta_elo": -93.63328241334719,
+            "flags": 0
+          },
+          "black": {
+            "w": 3,
+            "d": 10,
+            "l": 6,
+            "n": 19,
+            "points": 8.0,
+            "score": 0.42105263157894735,
+            "win_rate": 0.15789473684210525,
+            "decisive_share": 0.3333333333333333,
+            "delta_elo": -55.321079266512605,
+            "flags": 1
+          },
+          "wins": [
+            "002-VC-1",
+            "122-VC-1",
+            "122-VC-0",
+            "504-VC-1"
+          ],
+          "terminations": {
+            "THREEFOLD_REPETITION": 20,
+            "CHECKMATE": 15,
+            "INSUFFICIENT_MATERIAL": 2,
+            "TIME_FORFEIT": 1
+          }
+        }
+      },
+      "gaps": {
+        "CS-ES": {
+          "pairs": 19,
+          "delta": 0.10526315789473684,
+          "ci": [
+            0.013157894736842105,
+            0.19736842105263158
+          ],
+          "p": 0.076171875
+        },
+        "AS-ES": {
+          "pairs": 19,
+          "delta": 0.07894736842105263,
+          "ci": [
+            -0.02631578947368421,
+            0.17105263157894737
+          ],
+          "p": 0.24365234375
+        },
+        "AS-CS": {
+          "pairs": 19,
+          "delta": -0.02631578947368421,
+          "ci": [
+            -0.13157894736842105,
+            0.07894736842105263
+          ],
+          "p": 0.806640625
+        },
+        "VS-ES": {
+          "pairs": 19,
+          "delta": 0.06578947368421052,
+          "ci": [
+            -0.05263157894736842,
+            0.18421052631578946
+          ],
+          "p": 0.44140625
+        },
+        "VS-CS": {
+          "pairs": 19,
+          "delta": -0.039473684210526314,
+          "ci": [
+            -0.17105263157894737,
+            0.09210526315789473
+          ],
+          "p": 0.712890625
+        }
+      }
+    },
+    "4000": {
+      "arms": {
+        "CS": {
+          "black_minus_white": {
+            "delta": 0.14285714285714285,
+            "ci": [
+              0.0,
+              0.2857142857142857
+            ],
+            "p": 0.5
+          },
+          "w": 0,
+          "d": 12,
+          "l": 2,
+          "n": 14,
+          "points": 6.0,
+          "score": 0.42857142857142855,
+          "win_rate": 0.0,
+          "decisive_share": 0.0,
+          "delta_elo": -49.975494643319976,
+          "flags": 0,
+          "ci": [
+            0.35714285714285715,
+            0.5
+          ],
+          "p": 0.5,
+          "pairs": 7,
+          "pair_scores": [
+            0,
+            2,
+            5,
+            0,
+            0
+          ],
+          "white": {
+            "w": 0,
+            "d": 5,
+            "l": 2,
+            "n": 7,
+            "points": 2.5,
+            "score": 0.35714285714285715,
+            "win_rate": 0.0,
+            "decisive_share": 0.0,
+            "delta_elo": -102.10900204132243,
+            "flags": 0
+          },
+          "black": {
+            "w": 0,
+            "d": 7,
+            "l": 0,
+            "n": 7,
+            "points": 3.5,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "wins": [],
+          "terminations": {
+            "CHECKMATE": 2,
+            "THREEFOLD_REPETITION": 12
+          }
+        },
+        "AS": {
+          "black_minus_white": {
+            "delta": -0.125,
+            "ci": [
+              -0.3125,
+              0.0
+            ],
+            "p": 0.5
+          },
+          "w": 0,
+          "d": 14,
+          "l": 2,
+          "n": 16,
+          "points": 7.0,
+          "score": 0.4375,
+          "win_rate": 0.0,
+          "decisive_share": 0.0,
+          "delta_elo": -43.65778777002721,
+          "flags": 0,
+          "ci": [
+            0.34375,
+            0.5
+          ],
+          "p": 0.5,
+          "pairs": 8,
+          "pair_scores": [
+            0,
+            2,
+            6,
+            0,
+            0
+          ],
+          "white": {
+            "w": 0,
+            "d": 8,
+            "l": 0,
+            "n": 8,
+            "points": 4.0,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "black": {
+            "w": 0,
+            "d": 6,
+            "l": 2,
+            "n": 8,
+            "points": 3.0,
+            "score": 0.375,
+            "win_rate": 0.0,
+            "decisive_share": 0.0,
+            "delta_elo": -88.73949984654256,
+            "flags": 0
+          },
+          "wins": [],
+          "terminations": {
+            "THREEFOLD_REPETITION": 11,
+            "CHECKMATE": 2,
+            "INSUFFICIENT_MATERIAL": 3
+          }
+        },
+        "VS": {
+          "black_minus_white": {
+            "delta": 0.0625,
+            "ci": [
+              0.0,
+              0.1875
+            ],
+            "p": 1.0
+          },
+          "w": 0,
+          "d": 15,
+          "l": 1,
+          "n": 16,
+          "points": 7.5,
+          "score": 0.46875,
+          "win_rate": 0.0,
+          "decisive_share": 0.0,
+          "delta_elo": -21.74306492903708,
+          "flags": 0,
+          "ci": [
+            0.40625,
+            0.5
+          ],
+          "p": 1.0,
+          "pairs": 8,
+          "pair_scores": [
+            0,
+            1,
+            7,
+            0,
+            0
+          ],
+          "white": {
+            "w": 0,
+            "d": 7,
+            "l": 1,
+            "n": 8,
+            "points": 3.5,
+            "score": 0.4375,
+            "win_rate": 0.0,
+            "decisive_share": 0.0,
+            "delta_elo": -43.65778777002721,
+            "flags": 0
+          },
+          "black": {
+            "w": 0,
+            "d": 8,
+            "l": 0,
+            "n": 8,
+            "points": 4.0,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "wins": [],
+          "terminations": {
+            "THREEFOLD_REPETITION": 12,
+            "CHECKMATE": 1,
+            "INSUFFICIENT_MATERIAL": 2,
+            "FIFTY_MOVES": 1
+          }
+        },
+        "ES": {
+          "black_minus_white": {
+            "delta": -0.07142857142857142,
+            "ci": [
+              -0.21428571428571427,
+              0.0
+            ],
+            "p": 1.0
+          },
+          "w": 0,
+          "d": 13,
+          "l": 1,
+          "n": 14,
+          "points": 6.5,
+          "score": 0.4642857142857143,
+          "win_rate": 0.0,
+          "decisive_share": 0.0,
+          "delta_elo": -24.859162699537784,
+          "flags": 0,
+          "ci": [
+            0.39285714285714285,
+            0.5
+          ],
+          "p": 1.0,
+          "pairs": 7,
+          "pair_scores": [
+            0,
+            1,
+            6,
+            0,
+            0
+          ],
+          "white": {
+            "w": 0,
+            "d": 7,
+            "l": 0,
+            "n": 7,
+            "points": 3.5,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "black": {
+            "w": 0,
+            "d": 6,
+            "l": 1,
+            "n": 7,
+            "points": 3.0,
+            "score": 0.42857142857142855,
+            "win_rate": 0.0,
+            "decisive_share": 0.0,
+            "delta_elo": -49.975494643319976,
+            "flags": 0
+          },
+          "wins": [],
+          "terminations": {
+            "THREEFOLD_REPETITION": 11,
+            "CHECKMATE": 1,
+            "INSUFFICIENT_MATERIAL": 2
+          }
+        },
+        "CE": {
+          "black_minus_white": {
+            "delta": 0.0,
+            "ci": null,
+            "p": null
+          },
+          "w": 0,
+          "d": 14,
+          "l": 0,
+          "n": 14,
+          "points": 7.0,
+          "score": 0.5,
+          "win_rate": 0.0,
+          "decisive_share": null,
+          "delta_elo": 0.0,
+          "flags": 0,
+          "ci": null,
+          "p": null,
+          "pairs": 7,
+          "pair_scores": [
+            0,
+            0,
+            7,
+            0,
+            0
+          ],
+          "white": {
+            "w": 0,
+            "d": 7,
+            "l": 0,
+            "n": 7,
+            "points": 3.5,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "black": {
+            "w": 0,
+            "d": 7,
+            "l": 0,
+            "n": 7,
+            "points": 3.5,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "wins": [],
+          "terminations": {
+            "THREEFOLD_REPETITION": 13,
+            "INSUFFICIENT_MATERIAL": 1
+          }
+        },
+        "AE": {
+          "black_minus_white": {
+            "delta": 0.0,
+            "ci": null,
+            "p": null
+          },
+          "w": 0,
+          "d": 16,
+          "l": 0,
+          "n": 16,
+          "points": 8.0,
+          "score": 0.5,
+          "win_rate": 0.0,
+          "decisive_share": null,
+          "delta_elo": 0.0,
+          "flags": 0,
+          "ci": null,
+          "p": null,
+          "pairs": 8,
+          "pair_scores": [
+            0,
+            0,
+            8,
+            0,
+            0
+          ],
+          "white": {
+            "w": 0,
+            "d": 8,
+            "l": 0,
+            "n": 8,
+            "points": 4.0,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "black": {
+            "w": 0,
+            "d": 8,
+            "l": 0,
+            "n": 8,
+            "points": 4.0,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "wins": [],
+          "terminations": {
+            "THREEFOLD_REPETITION": 16
+          }
+        },
+        "VE": {
+          "black_minus_white": {
+            "delta": -0.07142857142857142,
+            "ci": [
+              -0.21428571428571427,
+              0.0
+            ],
+            "p": 1.0
+          },
+          "w": 1,
+          "d": 13,
+          "l": 0,
+          "n": 14,
+          "points": 7.5,
+          "score": 0.5357142857142857,
+          "win_rate": 0.07142857142857142,
+          "decisive_share": 1.0,
+          "delta_elo": 24.859162699537773,
+          "flags": 0,
+          "ci": [
+            0.5,
+            0.6071428571428571
+          ],
+          "p": 1.0,
+          "pairs": 7,
+          "pair_scores": [
+            0,
+            0,
+            6,
+            1,
+            0
+          ],
+          "white": {
+            "w": 1,
+            "d": 6,
+            "l": 0,
+            "n": 7,
+            "points": 4.0,
+            "score": 0.5714285714285714,
+            "win_rate": 0.14285714285714285,
+            "decisive_share": 1.0,
+            "delta_elo": 49.975494643319976,
+            "flags": 0
+          },
+          "black": {
+            "w": 0,
+            "d": 7,
+            "l": 0,
+            "n": 7,
+            "points": 3.5,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "wins": [
+            "503-VE-0"
+          ],
+          "terminations": {
+            "THREEFOLD_REPETITION": 13,
+            "CHECKMATE": 1
+          }
+        },
+        "VC": {
+          "black_minus_white": {
+            "delta": 0.0,
+            "ci": null,
+            "p": null
+          },
+          "w": 0,
+          "d": 14,
+          "l": 0,
+          "n": 14,
+          "points": 7.0,
+          "score": 0.5,
+          "win_rate": 0.0,
+          "decisive_share": null,
+          "delta_elo": 0.0,
+          "flags": 0,
+          "ci": null,
+          "p": null,
+          "pairs": 7,
+          "pair_scores": [
+            0,
+            0,
+            7,
+            0,
+            0
+          ],
+          "white": {
+            "w": 0,
+            "d": 7,
+            "l": 0,
+            "n": 7,
+            "points": 3.5,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "black": {
+            "w": 0,
+            "d": 7,
+            "l": 0,
+            "n": 7,
+            "points": 3.5,
+            "score": 0.5,
+            "win_rate": 0.0,
+            "decisive_share": null,
+            "delta_elo": 0.0,
+            "flags": 0
+          },
+          "wins": [],
+          "terminations": {
+            "THREEFOLD_REPETITION": 14
+          }
+        }
+      },
+      "gaps": {
+        "CS-ES": {
+          "pairs": 7,
+          "delta": -0.03571428571428571,
+          "ci": [
+            -0.10714285714285714,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "AS-ES": {
+          "pairs": 7,
+          "delta": -0.03571428571428571,
+          "ci": [
+            -0.10714285714285714,
+            0.0
+          ],
+          "p": 1.0
+        },
+        "AS-CS": {
+          "pairs": 7,
+          "delta": 0.0,
+          "ci": [
+            -0.10714285714285714,
+            0.10714285714285714
+          ],
+          "p": 1.0
+        },
+        "VS-ES": {
+          "pairs": 7,
+          "delta": 0.0,
+          "ci": [
+            -0.10714285714285714,
+            0.10714285714285714
+          ],
+          "p": 1.0
+        },
+        "VS-CS": {
+          "pairs": 7,
+          "delta": 0.03571428571428571,
+          "ci": [
+            0.0,
+            0.10714285714285714
+          ],
+          "p": 1.0
+        }
+      }
+    }
+  },
+  "metrics": {
+    "400": {
+      "A": {
+        "moves": 4280,
+        "check_evasions": 476,
+        "promotions": 14,
+        "underpromotions": 0,
+        "captures": 792,
+        "checks_given": 429,
+        "checkmates_delivered": 11,
+        "creative_pairs": 0,
+        "creative_switches": 0,
+        "creative_leader_choices": 0,
+        "creative_fallbacks": 0,
+        "creative_missing": 0,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 47,
+        "pv_bestmove_disagreements": 52,
+        "comparable_turns": 4280,
+        "peak_mib": 134.50390625,
+        "charged_s": 76.5050102,
+        "cpu_s": 78.328125,
+        "flags": 1,
+        "nodes": 127023285,
+        "reported_turns": 4281,
+        "median_of_game_median_depths": 12.0
+      },
+      "C": {
+        "moves": 61697,
+        "check_evasions": 6287,
+        "promotions": 180,
+        "underpromotions": 28,
+        "captures": 11480,
+        "checks_given": 5443,
+        "checkmates_delivered": 127,
+        "creative_pairs": 0,
+        "creative_switches": 0,
+        "creative_leader_choices": 0,
+        "creative_fallbacks": 0,
+        "creative_missing": 0,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 542,
+        "pv_bestmove_disagreements": 605,
+        "comparable_turns": 61697,
+        "peak_mib": 136.18359375,
+        "charged_s": 1090.1680857,
+        "cpu_s": 1110.15625,
+        "flags": 4,
+        "nodes": 1897127202,
+        "reported_turns": 61701,
+        "median_of_game_median_depths": 12.0
+      },
+      "V": {
+        "moves": 6708,
+        "check_evasions": 714,
+        "promotions": 21,
+        "underpromotions": 2,
+        "captures": 1200,
+        "checks_given": 662,
+        "checkmates_delivered": 13,
+        "creative_pairs": 953,
+        "creative_switches": 546,
+        "creative_leader_choices": 407,
+        "creative_fallbacks": 4123,
+        "creative_missing": 1632,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 99,
+        "pv_bestmove_disagreements": 118,
+        "comparable_turns": 6708,
+        "peak_mib": 135.26171875,
+        "charged_s": 119.3025665,
+        "cpu_s": 119.796875,
+        "flags": 3,
+        "nodes": 205986950,
+        "reported_turns": 6711,
+        "median_of_game_median_depths": 11.0
+      },
+      "E": {
+        "moves": 8351,
+        "check_evasions": 850,
+        "promotions": 29,
+        "underpromotions": 3,
+        "captures": 1595,
+        "checks_given": 784,
+        "checkmates_delivered": 21,
+        "creative_pairs": 0,
+        "creative_switches": 0,
+        "creative_leader_choices": 0,
+        "creative_fallbacks": 0,
+        "creative_missing": 0,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 0,
+        "pv_bestmove_disagreements": 92,
+        "comparable_turns": 8351,
+        "peak_mib": 134.88671875,
+        "charged_s": 149.7217239,
+        "cpu_s": 152.0625,
+        "flags": 0,
+        "nodes": 253611021,
+        "reported_turns": 8351,
+        "median_of_game_median_depths": 12.0
+      },
+      "S": {
+        "moves": 63430,
+        "check_evasions": 5291,
+        "promotions": 245,
+        "underpromotions": 26,
+        "captures": 12022,
+        "checks_given": 6809,
+        "checkmates_delivered": 163,
+        "creative_pairs": 0,
+        "creative_switches": 0,
+        "creative_leader_choices": 0,
+        "creative_fallbacks": 0,
+        "creative_missing": 0,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 2754,
+        "pv_bestmove_disagreements": 442,
+        "comparable_turns": 63430,
+        "peak_mib": 321.17578125,
+        "charged_s": 719.9566774,
+        "cpu_s": 963.859375,
+        "flags": 0,
+        "nodes": 1294196138,
+        "reported_turns": 63430,
+        "median_of_game_median_depths": 12.0
+      }
+    },
+    "4000": {
+      "A": {
+        "moves": 1415,
+        "check_evasions": 130,
+        "promotions": 3,
+        "underpromotions": 0,
+        "captures": 283,
+        "checks_given": 106,
+        "checkmates_delivered": 0,
+        "creative_pairs": 0,
+        "creative_switches": 0,
+        "creative_leader_choices": 0,
+        "creative_fallbacks": 0,
+        "creative_missing": 0,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 6,
+        "pv_bestmove_disagreements": 7,
+        "comparable_turns": 1415,
+        "peak_mib": 135.578125,
+        "charged_s": 162.6500236,
+        "cpu_s": 162.453125,
+        "flags": 0,
+        "nodes": 263962012,
+        "reported_turns": 1415,
+        "median_of_game_median_depths": 18.0
+      },
+      "C": {
+        "moves": 1879,
+        "check_evasions": 142,
+        "promotions": 3,
+        "underpromotions": 1,
+        "captures": 360,
+        "checks_given": 197,
+        "checkmates_delivered": 0,
+        "creative_pairs": 0,
+        "creative_switches": 0,
+        "creative_leader_choices": 0,
+        "creative_fallbacks": 0,
+        "creative_missing": 0,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 3,
+        "pv_bestmove_disagreements": 4,
+        "comparable_turns": 1879,
+        "peak_mib": 136.2109375,
+        "charged_s": 208.839662,
+        "cpu_s": 207.984375,
+        "flags": 0,
+        "nodes": 349234558,
+        "reported_turns": 1879,
+        "median_of_game_median_depths": 18.0
+      },
+      "V": {
+        "moves": 2368,
+        "check_evasions": 256,
+        "promotions": 2,
+        "underpromotions": 0,
+        "captures": 424,
+        "checks_given": 221,
+        "checkmates_delivered": 1,
+        "creative_pairs": 578,
+        "creative_switches": 337,
+        "creative_leader_choices": 241,
+        "creative_fallbacks": 1193,
+        "creative_missing": 597,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 14,
+        "pv_bestmove_disagreements": 15,
+        "comparable_turns": 2368,
+        "peak_mib": 136.109375,
+        "charged_s": 250.4552603,
+        "cpu_s": 249.875,
+        "flags": 0,
+        "nodes": 423277926,
+        "reported_turns": 2368,
+        "median_of_game_median_depths": 16.0
+      },
+      "E": {
+        "moves": 2523,
+        "check_evasions": 198,
+        "promotions": 3,
+        "underpromotions": 0,
+        "captures": 509,
+        "checks_given": 203,
+        "checkmates_delivered": 0,
+        "creative_pairs": 0,
+        "creative_switches": 0,
+        "creative_leader_choices": 0,
+        "creative_fallbacks": 0,
+        "creative_missing": 0,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 0,
+        "pv_bestmove_disagreements": 12,
+        "comparable_turns": 2523,
+        "peak_mib": 135.578125,
+        "charged_s": 288.9953947,
+        "cpu_s": 288.765625,
+        "flags": 0,
+        "nodes": 484470088,
+        "reported_turns": 2523,
+        "median_of_game_median_depths": 18.0
+      },
+      "S": {
+        "moves": 2848,
+        "check_evasions": 244,
+        "promotions": 8,
+        "underpromotions": 0,
+        "captures": 558,
+        "checks_given": 271,
+        "checkmates_delivered": 6,
+        "creative_pairs": 0,
+        "creative_switches": 0,
+        "creative_leader_choices": 0,
+        "creative_fallbacks": 0,
+        "creative_missing": 0,
+        "missing_exact_pv_turns": 0,
+        "bounded_final_turns": 18,
+        "pv_bestmove_disagreements": 4,
+        "comparable_turns": 2848,
+        "peak_mib": 321.17578125,
+        "charged_s": 274.6550292,
+        "cpu_s": 285.875,
+        "flags": 0,
+        "nodes": 449897577,
+        "reported_turns": 2848,
+        "median_of_game_median_depths": 18.0
+      }
+    }
+  },
+  "names": {
+    "A": "Rookline T06 Analysis",
+    "C": "Rookline Competitive 01",
+    "V": "Rookline Creative 01",
+    "E": "Rookline Evolution",
+    "S": "Stockfish 19"
+  },
+  "total": 1396,
+  "sf": 1186,
+  "skipped": [],
+  "omitted": [],
+  "fast_stop": false,
+  "protocol": "26121601",
+  "flags": 8,
+  "first500": {
+    "black_minus_white": {
+      "delta": -0.066,
+      "ci": [
+        -0.098,
+        -0.034
+      ],
+      "p": 7.979135593988176e-05
+    },
+    "w": 111,
+    "d": 748,
+    "l": 141,
+    "n": 1000,
+    "points": 485.0,
+    "score": 0.485,
+    "win_rate": 0.111,
+    "decisive_share": 0.44047619047619047,
+    "delta_elo": -10.426196175570956,
+    "flags": 3,
+    "ci": [
+      0.4705,
+      0.4995
+    ],
+    "p": 0.05450997272200528,
+    "pairs": 500,
+    "pair_scores": [
+      8,
+      102,
+      305,
+      82,
+      3
+    ],
+    "white": {
+      "w": 70,
+      "d": 378,
+      "l": 52,
+      "n": 500,
+      "points": 259.0,
+      "score": 0.518,
+      "win_rate": 0.14,
+      "decisive_share": 0.5737704918032787,
+      "delta_elo": 12.513088602553408,
+      "flags": 3
+    },
+    "black": {
+      "w": 41,
+      "d": 370,
+      "l": 89,
+      "n": 500,
+      "points": 226.0,
+      "score": 0.452,
+      "win_rate": 0.082,
+      "decisive_share": 0.3153846153846154,
+      "delta_elo": -33.45684946919482,
+      "flags": 0
+    },
+    "wins": [
+      "009-CS-1",
+      "009-CS-0",
+      "018-CS-0",
+      "019-CS-0",
+      "022-CS-0",
+      "028-CS-0",
+      "030-CS-0",
+      "031-CS-0",
+      "032-CS-0",
+      "037-CS-1",
+      "038-CS-0",
+      "048-CS-1",
+      "064-CS-0",
+      "065-CS-1",
+      "068-CS-0",
+      "070-CS-0",
+      "071-CS-0",
+      "074-CS-1",
+      "083-CS-0",
+      "095-CS-1",
+      "101-CS-0",
+      "103-CS-0",
+      "105-CS-0",
+      "106-CS-0",
+      "111-CS-0",
+      "119-CS-0",
+      "124-CS-1",
+      "125-CS-0",
+      "126-CS-0",
+      "127-CS-0",
+      "132-CS-0",
+      "143-CS-0",
+      "152-CS-1",
+      "162-CS-1",
+      "163-CS-0",
+      "168-CS-0",
+      "171-CS-1",
+      "181-CS-0",
+      "189-CS-1",
+      "191-CS-0",
+      "193-CS-1",
+      "202-CS-1",
+      "209-CS-1",
+      "212-CS-1",
+      "216-CS-0",
+      "220-CS-0",
+      "226-CS-0",
+      "226-CS-1",
+      "231-CS-0",
+      "232-CS-1",
+      "236-CS-0",
+      "237-CS-0",
+      "239-CS-0",
+      "240-CS-1",
+      "246-CS-1",
+      "248-CS-0",
+      "252-CS-0",
+      "254-CS-0",
+      "257-CS-0",
+      "259-CS-0",
+      "264-CS-1",
+      "268-CS-1",
+      "270-CS-0",
+      "284-CS-1",
+      "286-CS-0",
+      "289-CS-0",
+      "292-CS-1",
+      "304-CS-1",
+      "306-CS-1",
+      "308-CS-0",
+      "308-CS-1",
+      "315-CS-1",
+      "320-CS-0",
+      "321-CS-0",
+      "325-CS-0",
+      "327-CS-1",
+      "329-CS-0",
+      "336-CS-0",
+      "342-CS-0",
+      "343-CS-1",
+      "345-CS-1",
+      "349-CS-1",
+      "353-CS-0",
+      "366-CS-0",
+      "370-CS-1",
+      "373-CS-1",
+      "378-CS-1",
+      "383-CS-0",
+      "387-CS-0",
+      "390-CS-0",
+      "391-CS-0",
+      "392-CS-0",
+      "398-CS-0",
+      "412-CS-0",
+      "413-CS-1",
+      "416-CS-0",
+      "418-CS-1",
+      "423-CS-0",
+      "435-CS-0",
+      "442-CS-0",
+      "449-CS-0",
+      "450-CS-0",
+      "452-CS-0",
+      "457-CS-1",
+      "464-CS-1",
+      "465-CS-1",
+      "469-CS-0",
+      "470-CS-1",
+      "490-CS-1",
+      "494-CS-0",
+      "495-CS-0"
+    ],
+    "terminations": {
+      "THREEFOLD_REPETITION": 628,
+      "INSUFFICIENT_MATERIAL": 91,
+      "CHECKMATE": 250,
+      "TIME_FORFEIT": 3,
+      "FIFTY_MOVES": 21,
+      "STALEMATE": 7
+    }
+  },
+  "conditions": {
+    "timed_turns": 155507
+  }
+}

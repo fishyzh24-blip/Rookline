@@ -1,0 +1,21 @@
+[Event "Rookline Tempo confirmation"]
+[Site "Local"]
+[Date "2026.12.??"]
+[Round "89.2.1"]
+[White "Rookline Tempo"]
+[Black "Stockfish 19"]
+[Result "1-0"]
+[TimeControl "4+0.04"]
+[Termination "CHECKMATE"]
+[Opening "e4 c6 d3 d5 Nd2 g6 f4 Nf6 e5 Ng4 Ndf3 c5 d4 Nc6 c3 Qb6"]
+
+1. e4 c6 2. d3 d5 3. Nd2 g6 4. f4 Nf6 5. e5 Ng4 6. Ndf3 c5 7. d4 Nc6 8. c3 Qb6 9. h3
+Nh6 10. dxc5 Qxc5 11. a4 Nf5 12. b4 Qxc3+ 13. Bd2 Qb2 14. Rb1 Qa3 15. Kf2 d4 16. Bb5
+Bd7 17. Ne2 a6 18. Rb3 Qa2 19. Bd3 e6 20. Qb1 Qxb1 21. Rbxb1 h5 22. Rhc1 Nce7 23. a5
+Nd5 24. Nfxd4 Be7 25. Be4 Nxd4 26. Nxd4 Kd8 27. b5 axb5 28. Nxb5 Rc8 29. Bxd5 exd5
+30. Rxc8+ Kxc8 31. Be3 Kb8 32. Rb2 Re8 33. a6 bxa6 34. Nd6+ Ka8 35. Nxe8 Bxe8 36.
+Rb6 Bb5 37. e6 f5 38. Bd4 Bc4 39. g3 Bb5 40. Ke3 Bc4 41. Kd2 Bb5 42. Kc3 Bd8 43. Rd6
+Be7 44. Rxd5 Bc6 45. Re5 Kb7 46. Kc4 Bb5+ 47. Kb3 h4 48. gxh4 Bd6 49. Re1 Bxf4 50.
+Be5 Bh6 51. Rg1 Be8 52. Rd1 Be3 53. Rd8 Bc6 54. Rb8+ Ka7 55. e7 a5 56. Rc8 Bb5 57.
+e8=R a4+ 58. Kb4 Bxe8 59. Rxe8 Kb6 60. Re6+ Kb7 61. Kb5 Bc5 62. Kxc5 f4 63. Rb6+ Ka7
+64. Kc6 a3 65. Rb4 a2 66. Ra4# 1-0
